@@ -3,21 +3,21 @@
   {
    "cell_type": "code",
    "execution_count": 1,
-   "id": "0a0e5a31",
+   "id": "795ded7e",
    "metadata": {
     "_cell_guid": "b1076dfc-b9ad-4769-8c92-a6c4dae69d19",
     "_uuid": "8f2839f25d086af736a60e9eeb907d3b93b6e0e5",
     "execution": {
-     "iopub.execute_input": "2025-11-05T09:44:54.487783Z",
-     "iopub.status.busy": "2025-11-05T09:44:54.487571Z",
-     "iopub.status.idle": "2025-11-05T09:44:55.771367Z",
-     "shell.execute_reply": "2025-11-05T09:44:55.770452Z"
+     "iopub.execute_input": "2025-11-05T09:59:56.473536Z",
+     "iopub.status.busy": "2025-11-05T09:59:56.472721Z",
+     "iopub.status.idle": "2025-11-05T09:59:58.268728Z",
+     "shell.execute_reply": "2025-11-05T09:59:58.267548Z"
     },
     "papermill": {
-     "duration": 1.289618,
-     "end_time": "2025-11-05T09:44:55.772596",
+     "duration": 1.804837,
+     "end_time": "2025-11-05T09:59:58.270482",
      "exception": false,
-     "start_time": "2025-11-05T09:44:54.482978",
+     "start_time": "2025-11-05T09:59:56.465645",
      "status": "completed"
     },
     "tags": []
@@ -52,21 +52,38 @@
    ]
   },
   {
+   "cell_type": "markdown",
+   "id": "314c6eed",
+   "metadata": {
+    "papermill": {
+     "duration": 0.005223,
+     "end_time": "2025-11-05T09:59:58.281800",
+     "exception": false,
+     "start_time": "2025-11-05T09:59:58.276577",
+     "status": "completed"
+    },
+    "tags": []
+   },
+   "source": [
+    "# Step 1: Importing Libraries"
+   ]
+  },
+  {
    "cell_type": "code",
    "execution_count": 2,
-   "id": "17b77e62",
+   "id": "0ae810ff",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2025-11-05T09:44:55.780149Z",
-     "iopub.status.busy": "2025-11-05T09:44:55.779840Z",
-     "iopub.status.idle": "2025-11-05T09:44:57.704120Z",
-     "shell.execute_reply": "2025-11-05T09:44:57.703502Z"
+     "iopub.execute_input": "2025-11-05T09:59:58.294986Z",
+     "iopub.status.busy": "2025-11-05T09:59:58.293769Z",
+     "iopub.status.idle": "2025-11-05T10:00:00.902120Z",
+     "shell.execute_reply": "2025-11-05T10:00:00.901170Z"
     },
     "papermill": {
-     "duration": 1.929673,
-     "end_time": "2025-11-05T09:44:57.705752",
+     "duration": 2.616839,
+     "end_time": "2025-11-05T10:00:00.904157",
      "exception": false,
-     "start_time": "2025-11-05T09:44:55.776079",
+     "start_time": "2025-11-05T09:59:58.287318",
      "status": "completed"
     },
     "tags": []
@@ -86,21 +103,38 @@
    ]
   },
   {
+   "cell_type": "markdown",
+   "id": "c7a7bf45",
+   "metadata": {
+    "papermill": {
+     "duration": 0.005374,
+     "end_time": "2025-11-05T10:00:00.915442",
+     "exception": false,
+     "start_time": "2025-11-05T10:00:00.910068",
+     "status": "completed"
+    },
+    "tags": []
+   },
+   "source": [
+    "# Step 2. Load the Mushroom Data"
+   ]
+  },
+  {
    "cell_type": "code",
    "execution_count": 3,
-   "id": "eeb85700",
+   "id": "7245e1f1",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2025-11-05T09:44:57.712965Z",
-     "iopub.status.busy": "2025-11-05T09:44:57.712708Z",
-     "iopub.status.idle": "2025-11-05T09:44:57.745101Z",
-     "shell.execute_reply": "2025-11-05T09:44:57.744510Z"
+     "iopub.execute_input": "2025-11-05T10:00:00.928138Z",
+     "iopub.status.busy": "2025-11-05T10:00:00.927645Z",
+     "iopub.status.idle": "2025-11-05T10:00:00.981813Z",
+     "shell.execute_reply": "2025-11-05T10:00:00.980263Z"
     },
     "papermill": {
-     "duration": 0.037016,
-     "end_time": "2025-11-05T09:44:57.745999",
+     "duration": 0.062584,
+     "end_time": "2025-11-05T10:00:00.983711",
      "exception": false,
-     "start_time": "2025-11-05T09:44:57.708983",
+     "start_time": "2025-11-05T10:00:00.921127",
      "status": "completed"
     },
     "tags": []
@@ -123,21 +157,38 @@
    ]
   },
   {
+   "cell_type": "markdown",
+   "id": "396ce131",
+   "metadata": {
+    "papermill": {
+     "duration": 0.005476,
+     "end_time": "2025-11-05T10:00:00.995262",
+     "exception": false,
+     "start_time": "2025-11-05T10:00:00.989786",
+     "status": "completed"
+    },
+    "tags": []
+   },
+   "source": [
+    "# Step 3: Look at the data"
+   ]
+  },
+  {
    "cell_type": "code",
    "execution_count": 4,
-   "id": "ccbb2437",
+   "id": "78b049bb",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2025-11-05T09:44:57.752374Z",
-     "iopub.status.busy": "2025-11-05T09:44:57.752198Z",
-     "iopub.status.idle": "2025-11-05T09:44:57.764282Z",
-     "shell.execute_reply": "2025-11-05T09:44:57.763595Z"
+     "iopub.execute_input": "2025-11-05T10:00:01.007671Z",
+     "iopub.status.busy": "2025-11-05T10:00:01.007237Z",
+     "iopub.status.idle": "2025-11-05T10:00:01.027337Z",
+     "shell.execute_reply": "2025-11-05T10:00:01.026010Z"
     },
     "papermill": {
-     "duration": 0.016095,
-     "end_time": "2025-11-05T09:44:57.765163",
+     "duration": 0.028664,
+     "end_time": "2025-11-05T10:00:01.029263",
      "exception": false,
-     "start_time": "2025-11-05T09:44:57.749068",
+     "start_time": "2025-11-05T10:00:01.000599",
      "status": "completed"
     },
     "tags": []
@@ -176,82 +227,129 @@
     }
    ],
    "source": [
-    "# Preprocessing\n",
-    "# Check for missing values\n",
     "print(\"Missing values:\\n\", df.isnull().sum())"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "47d94de9",
+   "metadata": {
+    "papermill": {
+     "duration": 0.005336,
+     "end_time": "2025-11-05T10:00:01.040622",
+     "exception": false,
+     "start_time": "2025-11-05T10:00:01.035286",
+     "status": "completed"
+    },
+    "tags": []
+   },
+   "source": [
+    "# Step 4: Turn text into numbers (Label Encoding)"
    ]
   },
   {
    "cell_type": "code",
    "execution_count": 5,
-   "id": "df2c8293",
+   "id": "3aee0a53",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2025-11-05T09:44:57.771734Z",
-     "iopub.status.busy": "2025-11-05T09:44:57.771529Z",
-     "iopub.status.idle": "2025-11-05T09:44:57.805061Z",
-     "shell.execute_reply": "2025-11-05T09:44:57.804612Z"
+     "iopub.execute_input": "2025-11-05T10:00:01.054177Z",
+     "iopub.status.busy": "2025-11-05T10:00:01.053348Z",
+     "iopub.status.idle": "2025-11-05T10:00:01.105675Z",
+     "shell.execute_reply": "2025-11-05T10:00:01.104557Z"
     },
     "papermill": {
-     "duration": 0.037833,
-     "end_time": "2025-11-05T09:44:57.806000",
+     "duration": 0.061671,
+     "end_time": "2025-11-05T10:00:01.108012",
      "exception": false,
-     "start_time": "2025-11-05T09:44:57.768167",
+     "start_time": "2025-11-05T10:00:01.046341",
      "status": "completed"
     },
     "tags": []
    },
    "outputs": [],
    "source": [
-    "# Encode categorical variables\n",
     "le = LabelEncoder()\n",
     "for column in df.columns:\n",
     "    df[column] = le.fit_transform(df[column])"
    ]
   },
   {
+   "cell_type": "markdown",
+   "id": "e4f85643",
+   "metadata": {
+    "papermill": {
+     "duration": 0.005273,
+     "end_time": "2025-11-05T10:00:01.119581",
+     "exception": false,
+     "start_time": "2025-11-05T10:00:01.114308",
+     "status": "completed"
+    },
+    "tags": []
+   },
+   "source": [
+    "# Step 5: Split into features (X) and target (y)"
+   ]
+  },
+  {
    "cell_type": "code",
    "execution_count": 6,
-   "id": "d5aabab0",
+   "id": "0b51c413",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2025-11-05T09:44:57.812390Z",
-     "iopub.status.busy": "2025-11-05T09:44:57.812206Z",
-     "iopub.status.idle": "2025-11-05T09:44:57.823605Z",
-     "shell.execute_reply": "2025-11-05T09:44:57.822968Z"
+     "iopub.execute_input": "2025-11-05T10:00:01.131662Z",
+     "iopub.status.busy": "2025-11-05T10:00:01.131378Z",
+     "iopub.status.idle": "2025-11-05T10:00:01.146122Z",
+     "shell.execute_reply": "2025-11-05T10:00:01.144942Z"
     },
     "papermill": {
-     "duration": 0.015599,
-     "end_time": "2025-11-05T09:44:57.824612",
+     "duration": 0.022876,
+     "end_time": "2025-11-05T10:00:01.147935",
      "exception": false,
-     "start_time": "2025-11-05T09:44:57.809013",
+     "start_time": "2025-11-05T10:00:01.125059",
      "status": "completed"
     },
     "tags": []
    },
    "outputs": [],
    "source": [
-    "# Split features and target\n",
     "X = df.drop('class', axis=1)\n",
     "y = df['class']"
    ]
   },
   {
+   "cell_type": "markdown",
+   "id": "3e4e3df9",
+   "metadata": {
+    "papermill": {
+     "duration": 0.006109,
+     "end_time": "2025-11-05T10:00:01.159794",
+     "exception": false,
+     "start_time": "2025-11-05T10:00:01.153685",
+     "status": "completed"
+    },
+    "tags": []
+   },
+   "source": [
+    "# Step 6: Split into train (70%) and test (30%)"
+   ]
+  },
+  {
    "cell_type": "code",
    "execution_count": 7,
-   "id": "c666b339",
+   "id": "d38c0e86",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2025-11-05T09:44:57.830906Z",
-     "iopub.status.busy": "2025-11-05T09:44:57.830675Z",
-     "iopub.status.idle": "2025-11-05T09:44:57.837923Z",
-     "shell.execute_reply": "2025-11-05T09:44:57.837276Z"
+     "iopub.execute_input": "2025-11-05T10:00:01.171712Z",
+     "iopub.status.busy": "2025-11-05T10:00:01.171438Z",
+     "iopub.status.idle": "2025-11-05T10:00:01.181491Z",
+     "shell.execute_reply": "2025-11-05T10:00:01.180431Z"
     },
     "papermill": {
-     "duration": 0.0114,
-     "end_time": "2025-11-05T09:44:57.838811",
+     "duration": 0.018111,
+     "end_time": "2025-11-05T10:00:01.183345",
      "exception": false,
-     "start_time": "2025-11-05T09:44:57.827411",
+     "start_time": "2025-11-05T10:00:01.165234",
      "status": "completed"
     },
     "tags": []
@@ -269,88 +367,134 @@
     }
    ],
    "source": [
-    "# Check class distribution\n",
     "print(\"Class distribution:\", y.value_counts())"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "a9b00a3f",
+   "metadata": {
+    "papermill": {
+     "duration": 0.005119,
+     "end_time": "2025-11-05T10:00:01.194141",
+     "exception": false,
+     "start_time": "2025-11-05T10:00:01.189022",
+     "status": "completed"
+    },
+    "tags": []
+   },
+   "source": [
+    "# Step 7: Scale the numbers (make them same size)"
    ]
   },
   {
    "cell_type": "code",
    "execution_count": 8,
-   "id": "78b4a76b",
+   "id": "022c567d",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2025-11-05T09:44:57.844937Z",
-     "iopub.status.busy": "2025-11-05T09:44:57.844762Z",
-     "iopub.status.idle": "2025-11-05T09:44:57.852541Z",
-     "shell.execute_reply": "2025-11-05T09:44:57.851958Z"
+     "iopub.execute_input": "2025-11-05T10:00:01.206566Z",
+     "iopub.status.busy": "2025-11-05T10:00:01.206246Z",
+     "iopub.status.idle": "2025-11-05T10:00:01.218604Z",
+     "shell.execute_reply": "2025-11-05T10:00:01.217152Z"
     },
     "papermill": {
-     "duration": 0.011735,
-     "end_time": "2025-11-05T09:44:57.853330",
+     "duration": 0.021188,
+     "end_time": "2025-11-05T10:00:01.220576",
      "exception": false,
-     "start_time": "2025-11-05T09:44:57.841595",
+     "start_time": "2025-11-05T10:00:01.199388",
      "status": "completed"
     },
     "tags": []
    },
    "outputs": [],
    "source": [
-    "# Split into training and testing sets\n",
     "X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.3, random_state=42)"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "5c086e42",
+   "metadata": {
+    "papermill": {
+     "duration": 0.005106,
+     "end_time": "2025-11-05T10:00:01.231185",
+     "exception": false,
+     "start_time": "2025-11-05T10:00:01.226079",
+     "status": "completed"
+    },
+    "tags": []
+   },
+   "source": [
+    "# STEP 8: Train two models"
    ]
   },
   {
    "cell_type": "code",
    "execution_count": 9,
-   "id": "63513c47",
+   "id": "9367d0c4",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2025-11-05T09:44:57.859578Z",
-     "iopub.status.busy": "2025-11-05T09:44:57.859394Z",
-     "iopub.status.idle": "2025-11-05T09:44:57.880937Z",
-     "shell.execute_reply": "2025-11-05T09:44:57.880194Z"
+     "iopub.execute_input": "2025-11-05T10:00:01.242994Z",
+     "iopub.status.busy": "2025-11-05T10:00:01.242668Z",
+     "iopub.status.idle": "2025-11-05T10:00:01.275861Z",
+     "shell.execute_reply": "2025-11-05T10:00:01.274948Z"
     },
     "papermill": {
-     "duration": 0.026244,
-     "end_time": "2025-11-05T09:44:57.882422",
+     "duration": 0.04129,
+     "end_time": "2025-11-05T10:00:01.277783",
      "exception": false,
-     "start_time": "2025-11-05T09:44:57.856178",
+     "start_time": "2025-11-05T10:00:01.236493",
      "status": "completed"
     },
     "tags": []
    },
    "outputs": [],
    "source": [
-    "# Scale features\n",
     "scaler = StandardScaler()\n",
     "X_train = scaler.fit_transform(X_train)\n",
     "X_test = scaler.transform(X_test)"
    ]
   },
   {
+   "cell_type": "markdown",
+   "id": "55495788",
+   "metadata": {
+    "papermill": {
+     "duration": 0.005275,
+     "end_time": "2025-11-05T10:00:01.288505",
+     "exception": false,
+     "start_time": "2025-11-05T10:00:01.283230",
+     "status": "completed"
+    },
+    "tags": []
+   },
+   "source": [
+    "# Step 9: Get predictions and probabilities"
+   ]
+  },
+  {
    "cell_type": "code",
    "execution_count": 10,
-   "id": "fe7f918c",
+   "id": "7c8a704c",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2025-11-05T09:44:57.889210Z",
-     "iopub.status.busy": "2025-11-05T09:44:57.889018Z",
-     "iopub.status.idle": "2025-11-05T09:44:58.126040Z",
-     "shell.execute_reply": "2025-11-05T09:44:58.125510Z"
+     "iopub.execute_input": "2025-11-05T10:00:01.300774Z",
+     "iopub.status.busy": "2025-11-05T10:00:01.299858Z",
+     "iopub.status.idle": "2025-11-05T10:00:01.648333Z",
+     "shell.execute_reply": "2025-11-05T10:00:01.647173Z"
     },
     "papermill": {
-     "duration": 0.241492,
-     "end_time": "2025-11-05T09:44:58.127208",
+     "duration": 0.356546,
+     "end_time": "2025-11-05T10:00:01.650218",
      "exception": false,
-     "start_time": "2025-11-05T09:44:57.885716",
+     "start_time": "2025-11-05T10:00:01.293672",
      "status": "completed"
     },
     "tags": []
    },
    "outputs": [],
    "source": [
-    "# Model Implementation\n",
-    "# Random Forest Classifier\n",
     "rf = RandomForestClassifier(n_estimators=100, random_state=42)\n",
     "rf.fit(X_train, y_train)\n",
     "y_pred_rf = rf.predict(X_test)\n",
@@ -358,28 +502,44 @@
    ]
   },
   {
+   "cell_type": "markdown",
+   "id": "731e0a26",
+   "metadata": {
+    "papermill": {
+     "duration": 0.005586,
+     "end_time": "2025-11-05T10:00:01.661628",
+     "exception": false,
+     "start_time": "2025-11-05T10:00:01.656042",
+     "status": "completed"
+    },
+    "tags": []
+   },
+   "source": [
+    "# Step 10: Show how good the models are"
+   ]
+  },
+  {
    "cell_type": "code",
    "execution_count": 11,
-   "id": "7e796584",
+   "id": "a8953281",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2025-11-05T09:44:58.133902Z",
-     "iopub.status.busy": "2025-11-05T09:44:58.133397Z",
-     "iopub.status.idle": "2025-11-05T09:44:58.183202Z",
-     "shell.execute_reply": "2025-11-05T09:44:58.182709Z"
+     "iopub.execute_input": "2025-11-05T10:00:01.673838Z",
+     "iopub.status.busy": "2025-11-05T10:00:01.673509Z",
+     "iopub.status.idle": "2025-11-05T10:00:01.891233Z",
+     "shell.execute_reply": "2025-11-05T10:00:01.889179Z"
     },
     "papermill": {
-     "duration": 0.054326,
-     "end_time": "2025-11-05T09:44:58.184557",
+     "duration": 0.22695,
+     "end_time": "2025-11-05T10:00:01.894132",
      "exception": false,
-     "start_time": "2025-11-05T09:44:58.130231",
+     "start_time": "2025-11-05T10:00:01.667182",
      "status": "completed"
     },
     "tags": []
    },
    "outputs": [],
    "source": [
-    "# Logistic Regression (simpler model for smoother ROC curve)\n",
     "lr = LogisticRegression(random_state=42, max_iter=1000)\n",
     "lr.fit(X_train, y_train)\n",
     "y_pred_lr = lr.predict(X_test)\n",
@@ -387,21 +547,55 @@
    ]
   },
   {
+   "cell_type": "markdown",
+   "id": "054d6ba5",
+   "metadata": {
+    "papermill": {
+     "duration": 0.009109,
+     "end_time": "2025-11-05T10:00:01.912087",
+     "exception": false,
+     "start_time": "2025-11-05T10:00:01.902978",
+     "status": "completed"
+    },
+    "tags": []
+   },
+   "source": [
+    "# "
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "7844aba3",
+   "metadata": {
+    "papermill": {
+     "duration": 0.009173,
+     "end_time": "2025-11-05T10:00:01.930781",
+     "exception": false,
+     "start_time": "2025-11-05T10:00:01.921608",
+     "status": "completed"
+    },
+    "tags": []
+   },
+   "source": [
+    "# Chart 1: Confusion Matrix (Random Forest)"
+   ]
+  },
+  {
    "cell_type": "code",
    "execution_count": 12,
-   "id": "9f907b4a",
+   "id": "23d63b84",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2025-11-05T09:44:58.193270Z",
-     "iopub.status.busy": "2025-11-05T09:44:58.193085Z",
-     "iopub.status.idle": "2025-11-05T09:44:58.399486Z",
-     "shell.execute_reply": "2025-11-05T09:44:58.398882Z"
+     "iopub.execute_input": "2025-11-05T10:00:01.950306Z",
+     "iopub.status.busy": "2025-11-05T10:00:01.949625Z",
+     "iopub.status.idle": "2025-11-05T10:00:02.219793Z",
+     "shell.execute_reply": "2025-11-05T10:00:02.218857Z"
     },
     "papermill": {
-     "duration": 0.211827,
-     "end_time": "2025-11-05T09:44:58.400529",
+     "duration": 0.281766,
+     "end_time": "2025-11-05T10:00:02.221325",
      "exception": false,
-     "start_time": "2025-11-05T09:44:58.188702",
+     "start_time": "2025-11-05T10:00:01.939559",
      "status": "completed"
     },
     "tags": []
@@ -419,7 +613,6 @@
     }
    ],
    "source": [
-    "# Visualization 1: Confusion Matrix (Random Forest)\n",
     "cm_rf = confusion_matrix(y_test, y_pred_rf)\n",
     "plt.figure(figsize=(6, 4))\n",
     "sns.heatmap(cm_rf, annot=True, fmt='d', cmap='Blues', xticklabels=['Edible', 'Poisonous'], yticklabels=['Edible', 'Poisonous'])\n",
@@ -430,21 +623,38 @@
    ]
   },
   {
+   "cell_type": "markdown",
+   "id": "48d2ecf0",
+   "metadata": {
+    "papermill": {
+     "duration": 0.005425,
+     "end_time": "2025-11-05T10:00:02.232808",
+     "exception": false,
+     "start_time": "2025-11-05T10:00:02.227383",
+     "status": "completed"
+    },
+    "tags": []
+   },
+   "source": [
+    "# Chart 2: ROC Curve (Both Models)"
+   ]
+  },
+  {
    "cell_type": "code",
    "execution_count": 13,
-   "id": "6b0c1738",
+   "id": "ce446886",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2025-11-05T09:44:58.407718Z",
-     "iopub.status.busy": "2025-11-05T09:44:58.407543Z",
-     "iopub.status.idle": "2025-11-05T09:44:58.538933Z",
-     "shell.execute_reply": "2025-11-05T09:44:58.538308Z"
+     "iopub.execute_input": "2025-11-05T10:00:02.245428Z",
+     "iopub.status.busy": "2025-11-05T10:00:02.245148Z",
+     "iopub.status.idle": "2025-11-05T10:00:02.437758Z",
+     "shell.execute_reply": "2025-11-05T10:00:02.436946Z"
     },
     "papermill": {
-     "duration": 0.135886,
-     "end_time": "2025-11-05T09:44:58.539835",
+     "duration": 0.200952,
+     "end_time": "2025-11-05T10:00:02.439566",
      "exception": false,
-     "start_time": "2025-11-05T09:44:58.403949",
+     "start_time": "2025-11-05T10:00:02.238614",
      "status": "completed"
     },
     "tags": []
@@ -462,7 +672,6 @@
     }
    ],
    "source": [
-    "# ROC Curve\n",
     "y_prob = rf.predict_proba(X_test)[:, 1]\n",
     "fpr, tpr, _ = roc_curve(y_test, y_prob)\n",
     "plt.figure(figsize=(6, 4))\n",
@@ -476,21 +685,38 @@
    ]
   },
   {
+   "cell_type": "markdown",
+   "id": "f96000b3",
+   "metadata": {
+    "papermill": {
+     "duration": 0.006193,
+     "end_time": "2025-11-05T10:00:02.452751",
+     "exception": false,
+     "start_time": "2025-11-05T10:00:02.446558",
+     "status": "completed"
+    },
+    "tags": []
+   },
+   "source": [
+    "# Chart 3: Precision-Recall Curve"
+   ]
+  },
+  {
    "cell_type": "code",
    "execution_count": 14,
-   "id": "e03d18c7",
+   "id": "6b71ffcd",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2025-11-05T09:44:58.547630Z",
-     "iopub.status.busy": "2025-11-05T09:44:58.547445Z",
-     "iopub.status.idle": "2025-11-05T09:44:58.668747Z",
-     "shell.execute_reply": "2025-11-05T09:44:58.668115Z"
+     "iopub.execute_input": "2025-11-05T10:00:02.466271Z",
+     "iopub.status.busy": "2025-11-05T10:00:02.465909Z",
+     "iopub.status.idle": "2025-11-05T10:00:02.642577Z",
+     "shell.execute_reply": "2025-11-05T10:00:02.641721Z"
     },
     "papermill": {
-     "duration": 0.126123,
-     "end_time": "2025-11-05T09:44:58.669701",
+     "duration": 0.185083,
+     "end_time": "2025-11-05T10:00:02.643936",
      "exception": false,
-     "start_time": "2025-11-05T09:44:58.543578",
+     "start_time": "2025-11-05T10:00:02.458853",
      "status": "completed"
     },
     "tags": []
@@ -508,7 +734,6 @@
     }
    ],
    "source": [
-    "# Precision-Recall Curve\n",
     "precision, recall, _ = precision_recall_curve(y_test, y_prob)\n",
     "plt.figure(figsize=(6, 4))\n",
     "plt.plot(recall, precision, label='Precision-Recall Curve', color='darkgreen', linewidth=2)\n",
@@ -522,21 +747,38 @@
    ]
   },
   {
+   "cell_type": "markdown",
+   "id": "45879ce9",
+   "metadata": {
+    "papermill": {
+     "duration": 0.00665,
+     "end_time": "2025-11-05T10:00:02.658004",
+     "exception": false,
+     "start_time": "2025-11-05T10:00:02.651354",
+     "status": "completed"
+    },
+    "tags": []
+   },
+   "source": [
+    "# Chart 4: Class Distribution Plot"
+   ]
+  },
+  {
    "cell_type": "code",
    "execution_count": 15,
-   "id": "563262d5",
+   "id": "a494593b",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2025-11-05T09:44:58.678090Z",
-     "iopub.status.busy": "2025-11-05T09:44:58.677932Z",
-     "iopub.status.idle": "2025-11-05T09:44:58.774711Z",
-     "shell.execute_reply": "2025-11-05T09:44:58.774193Z"
+     "iopub.execute_input": "2025-11-05T10:00:02.673007Z",
+     "iopub.status.busy": "2025-11-05T10:00:02.672687Z",
+     "iopub.status.idle": "2025-11-05T10:00:02.811380Z",
+     "shell.execute_reply": "2025-11-05T10:00:02.810506Z"
     },
     "papermill": {
-     "duration": 0.101872,
-     "end_time": "2025-11-05T09:44:58.775660",
+     "duration": 0.147808,
+     "end_time": "2025-11-05T10:00:02.812815",
      "exception": false,
-     "start_time": "2025-11-05T09:44:58.673788",
+     "start_time": "2025-11-05T10:00:02.665007",
      "status": "completed"
     },
     "tags": []
@@ -554,7 +796,6 @@
     }
    ],
    "source": [
-    "# Visualization 3: Class Distribution Plot\n",
     "plt.figure(figsize=(6, 4))\n",
     "sns.countplot(x=y, palette='Set2')\n",
     "plt.title('Class Distribution of Mushrooms', fontsize=14)\n",
@@ -565,21 +806,38 @@
    ]
   },
   {
+   "cell_type": "markdown",
+   "id": "2968aa0f",
+   "metadata": {
+    "papermill": {
+     "duration": 0.007072,
+     "end_time": "2025-11-05T10:00:02.827359",
+     "exception": false,
+     "start_time": "2025-11-05T10:00:02.820287",
+     "status": "completed"
+    },
+    "tags": []
+   },
+   "source": [
+    "# Chart 5: Decision Boundary Plot\n"
+   ]
+  },
+  {
    "cell_type": "code",
    "execution_count": 16,
-   "id": "015eae06",
+   "id": "fc60dce8",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2025-11-05T09:44:58.785750Z",
-     "iopub.status.busy": "2025-11-05T09:44:58.785566Z",
-     "iopub.status.idle": "2025-11-05T09:44:58.799104Z",
-     "shell.execute_reply": "2025-11-05T09:44:58.798581Z"
+     "iopub.execute_input": "2025-11-05T10:00:02.843328Z",
+     "iopub.status.busy": "2025-11-05T10:00:02.842596Z",
+     "iopub.status.idle": "2025-11-05T10:00:02.859113Z",
+     "shell.execute_reply": "2025-11-05T10:00:02.858123Z"
     },
     "papermill": {
-     "duration": 0.019574,
-     "end_time": "2025-11-05T09:44:58.800139",
+     "duration": 0.026129,
+     "end_time": "2025-11-05T10:00:02.860700",
      "exception": false,
-     "start_time": "2025-11-05T09:44:58.780565",
+     "start_time": "2025-11-05T10:00:02.834571",
      "status": "completed"
     },
     "tags": []
@@ -599,19 +857,19 @@
   {
    "cell_type": "code",
    "execution_count": 17,
-   "id": "d79f3779",
+   "id": "6a5b4cec",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2025-11-05T09:44:58.810064Z",
-     "iopub.status.busy": "2025-11-05T09:44:58.809897Z",
-     "iopub.status.idle": "2025-11-05T09:44:58.962696Z",
-     "shell.execute_reply": "2025-11-05T09:44:58.961996Z"
+     "iopub.execute_input": "2025-11-05T10:00:02.876537Z",
+     "iopub.status.busy": "2025-11-05T10:00:02.876209Z",
+     "iopub.status.idle": "2025-11-05T10:00:03.098968Z",
+     "shell.execute_reply": "2025-11-05T10:00:03.098137Z"
     },
     "papermill": {
-     "duration": 0.158506,
-     "end_time": "2025-11-05T09:44:58.963675",
+     "duration": 0.232382,
+     "end_time": "2025-11-05T10:00:03.100559",
      "exception": false,
-     "start_time": "2025-11-05T09:44:58.805169",
+     "start_time": "2025-11-05T10:00:02.868177",
      "status": "completed"
     },
     "tags": []
@@ -640,19 +898,19 @@
   {
    "cell_type": "code",
    "execution_count": 18,
-   "id": "8e48dd95",
+   "id": "ea2bc3d5",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2025-11-05T09:44:58.973259Z",
-     "iopub.status.busy": "2025-11-05T09:44:58.973066Z",
-     "iopub.status.idle": "2025-11-05T09:44:58.990624Z",
-     "shell.execute_reply": "2025-11-05T09:44:58.990080Z"
+     "iopub.execute_input": "2025-11-05T10:00:03.118339Z",
+     "iopub.status.busy": "2025-11-05T10:00:03.117645Z",
+     "iopub.status.idle": "2025-11-05T10:00:03.143480Z",
+     "shell.execute_reply": "2025-11-05T10:00:03.142480Z"
     },
     "papermill": {
-     "duration": 0.023533,
-     "end_time": "2025-11-05T09:44:58.991802",
+     "duration": 0.035946,
+     "end_time": "2025-11-05T10:00:03.145137",
      "exception": false,
-     "start_time": "2025-11-05T09:44:58.968269",
+     "start_time": "2025-11-05T10:00:03.109191",
      "status": "completed"
     },
     "tags": []
@@ -670,19 +928,19 @@
   {
    "cell_type": "code",
    "execution_count": 19,
-   "id": "55939c43",
+   "id": "216ffcc6",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2025-11-05T09:44:59.001422Z",
-     "iopub.status.busy": "2025-11-05T09:44:59.001224Z",
-     "iopub.status.idle": "2025-11-05T09:44:59.211829Z",
-     "shell.execute_reply": "2025-11-05T09:44:59.211178Z"
+     "iopub.execute_input": "2025-11-05T10:00:03.162112Z",
+     "iopub.status.busy": "2025-11-05T10:00:03.161766Z",
+     "iopub.status.idle": "2025-11-05T10:00:03.462642Z",
+     "shell.execute_reply": "2025-11-05T10:00:03.461687Z"
     },
     "papermill": {
-     "duration": 0.216421,
-     "end_time": "2025-11-05T09:44:59.212853",
+     "duration": 0.310828,
+     "end_time": "2025-11-05T10:00:03.463997",
      "exception": false,
-     "start_time": "2025-11-05T09:44:58.996432",
+     "start_time": "2025-11-05T10:00:03.153169",
      "status": "completed"
     },
     "tags": []
@@ -712,13 +970,13 @@
   },
   {
    "cell_type": "markdown",
-   "id": "b5e9b07c",
+   "id": "2d822034",
    "metadata": {
     "papermill": {
-     "duration": 0.004439,
-     "end_time": "2025-11-05T09:44:59.222373",
+     "duration": 0.00783,
+     "end_time": "2025-11-05T10:00:03.480305",
      "exception": false,
-     "start_time": "2025-11-05T09:44:59.217934",
+     "start_time": "2025-11-05T10:00:03.472475",
      "status": "completed"
     },
     "tags": []
@@ -729,13 +987,13 @@
   },
   {
    "cell_type": "markdown",
-   "id": "16056d28",
+   "id": "665f1c35",
    "metadata": {
     "papermill": {
-     "duration": 0.004632,
-     "end_time": "2025-11-05T09:44:59.232243",
+     "duration": 0.008031,
+     "end_time": "2025-11-05T10:00:03.496454",
      "exception": false,
-     "start_time": "2025-11-05T09:44:59.227611",
+     "start_time": "2025-11-05T10:00:03.488423",
      "status": "completed"
     },
     "tags": []
@@ -813,14 +1071,14 @@
   },
   "papermill": {
    "default_parameters": {},
-   "duration": 8.49854,
-   "end_time": "2025-11-05T09:44:59.754329",
+   "duration": 12.195289,
+   "end_time": "2025-11-05T10:00:04.223816",
    "environment_variables": {},
    "exception": null,
    "input_path": "__notebook__.ipynb",
    "output_path": "__notebook__.ipynb",
    "parameters": {},
-   "start_time": "2025-11-05T09:44:51.255789",
+   "start_time": "2025-11-05T09:59:52.028527",
    "version": "2.6.0"
   }
  },
